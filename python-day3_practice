@@ -1,0 +1,1247 @@
+# Day 03 – Conditional Statements and Decision Making
+
+**SMVEC Placement Training**
+
+- **Language:** Python 3
+- **Platform:** HackerRank
+- **Total Programs:** 17
+
+---
+
+## Question 01 – Positive or Negative
+
+### Problem Statement
+Guna wants to find whether a given number is Positive, Negative or Zero.
+
+### Input Format
+- One integer.
+
+### Output Format
+- If number is greater than 0 – Positive.
+- If number is less than 0 – Negative.
+- If number is 0 – Zero.
+
+### Sample Input 1
+```text
+7
+```
+
+### Sample Output 1
+```text
+The Given Number 7 is Positive.
+```
+
+### Sample Input 2
+```text
+-7
+```
+
+### Sample Output 2
+```text
+The Given Number -7 is Negative.
+```
+
+### Sample Input 3
+```text
+0
+```
+
+### Sample Output 3
+```text
+The Given Number 0 is Zero.
+```
+
+### Python Code
+```python
+a = int(input())
+
+if a > 0:
+    print(f"The Given Number {a} is Positive.")
+elif a < 0:
+    print(f"The Given Number {a} is Negative.")
+else:
+    print(f"The Given Number {a} is Zero.")
+```
+
+---
+
+## Question 02 – Grading System
+
+### Problem Statement
+Dheena wants to understand how grading marks work in education. Read the student's name and five subject marks, calculate the total and average, and generate the grade based on the average.
+
+### Grading System
+
+| Average Marks | Grade |
+|---|---|
+| 100 | S |
+| 90–99 | A |
+| 80–89 | B |
+| 70–79 | C |
+| 60–69 | D |
+| 50–59 | E |
+| Less than 50 | Fail |
+
+### Input Format
+1. First input – Student name.
+2. Next five inputs – Integer marks.
+
+### Sample Input 1
+```text
+John
+100
+99
+100
+100
+99
+```
+
+### Sample Output 1
+```text
+Name of the Student:John
+Total Mark:498
+Average Mark:99.6
+Grade Mark:A
+```
+
+### Sample Input 2
+```text
+Nivi
+30
+30
+30
+30
+30
+```
+
+### Sample Output 2
+```text
+Name of the Student:Nivi
+Total Mark:150
+Average Mark:30.0
+Grade Mark:Fail
+```
+
+### Python Code
+```python
+name = input().strip()
+
+m1 = int(input())
+m2 = int(input())
+m3 = int(input())
+m4 = int(input())
+m5 = int(input())
+
+total = m1 + m2 + m3 + m4 + m5
+avg = total / 5
+
+if avg == 100:
+    grade = "S"
+elif avg >= 90:
+    grade = "A"
+elif avg >= 80:
+    grade = "B"
+elif avg >= 70:
+    grade = "C"
+elif avg >= 60:
+    grade = "D"
+elif avg >= 50:
+    grade = "E"
+else:
+    grade = "Fail"
+
+print(f"Name of the Student:{name}")
+print(f"Total Mark:{total}")
+print(f"Average Mark:{avg}")
+print(f"Grade Mark:{grade}")
+```
+
+---
+
+## Question 03 – Sum of Digits
+
+### Problem Statement
+Sanjay wants to calculate the sum of the digits of a two-digit integer.
+
+For example:
+
+45 = 4 + 5 = 9
+
+If the input is above 99 or below 10, display "Invalid Input".
+
+### Input Format
+- One integer.
+
+### Constraints
+- Given N is greater than 9 and less than 99.
+
+### Sample Input 1
+```text
+23
+```
+
+### Sample Output 1
+```text
+Sum of Digit 23 is 005
+```
+
+### Sample Input 2
+```text
+56
+```
+
+### Sample Output 2
+```text
+Sum of Digit 56 is 011
+```
+
+### Sample Input 3
+```text
+100
+```
+
+### Sample Output 3
+```text
+Invalid Input
+```
+
+### Python Code
+```python
+N = int(input())
+
+if N < 10 or N > 99:
+    print("Invalid Input")
+else:
+    f = N % 10
+    l = N // 10
+    a = l + f
+
+    print(f"Sum of Digit {N} is {a:03d}")
+```
+
+---
+
+## Question 04 – Character Type
+
+### Problem Statement
+Sela wants to identify whether a given character is an Upper Case letter, Lower Case letter, Number or Symbol.
+
+### Input Format
+- One character.
+
+### Output Format
+- Uppercase alphabet – Upper Case.
+- Lowercase alphabet – Lower Case.
+- Digit – Number.
+- Special character – Symbol.
+
+### Sample Input 1
+```text
+A
+```
+
+### Sample Output 1
+```text
+The Given Character A is Upper Case...
+```
+
+### Sample Input 2
+```text
+a
+```
+
+### Sample Output 2
+```text
+The Given Character a is Lower Case...
+```
+
+### Sample Input 3
+```text
+4
+```
+
+### Sample Output 3
+```text
+The Given Character 4 is Number...
+```
+
+### Sample Input 4
+```text
+#
+```
+
+### Sample Output 4
+```text
+The Given Character # is Symbol...
+```
+
+### Python Code
+```python
+ch = input()
+
+if ch >= 'A' and ch <= 'Z':
+    print(f"The Given Character {ch} is Upper Case...")
+elif ch >= 'a' and ch <= 'z':
+    print(f"The Given Character {ch} is Lower Case...")
+elif ch >= '0' and ch <= '9':
+    print(f"The Given Character {ch} is Number...")
+else:
+    print(f"The Given Character {ch} is Symbol...")
+```
+
+---
+
+## Question 05 – Leap Year or Not
+
+### Problem Statement
+Deepak wants to identify whether a given year is a Leap Year or Not.
+
+Rules:
+- A century year is a year ending with 00.
+- A century year is a leap year only if it is divisible by 400.
+- A non-century year is a leap year if it is divisible by 4.
+
+### Input Format
+- One integer representing the year.
+
+### Sample Input 1
+```text
+1900
+```
+
+### Sample Output 1
+```text
+The Given Year 1900 is Not a Leap Year.
+```
+
+### Sample Input 2
+```text
+2000
+```
+
+### Sample Output 2
+```text
+The Given Year 2000 is a Leap Year.
+```
+
+### Sample Input 3
+```text
+2015
+```
+
+### Sample Output 3
+```text
+The Given Year 2015 is Not a Leap Year.
+```
+
+### Python Code
+```python
+a = int(input())
+
+if a % 400 == 0:
+    print(f"The Given Year {a} is a Leap Year.")
+elif a % 100 == 0:
+    print(f"The Given Year {a} is Not a Leap Year.")
+elif a % 4 == 0:
+    print(f"The Given Year {a} is a Leap Year.")
+else:
+    print(f"The Given Year {a} is Not a Leap Year.")
+```
+
+---
+
+## Question 06 – Vowels or Consonants
+
+### Problem Statement
+Maya wants to identify whether a given alphabet is a Vowel or Consonant.
+
+If the input is not an alphabet, display "Invalid Input".
+
+### Input Format
+- One character.
+
+### Sample Input 1
+```text
+A
+```
+
+### Sample Output 1
+```text
+The Character A is Vowel
+```
+
+### Sample Input 2
+```text
+B
+```
+
+### Sample Output 2
+```text
+The Character B is Consonant
+```
+
+### Sample Input 3
+```text
+u
+```
+
+### Sample Output 3
+```text
+The Character u is Vowel
+```
+
+### Sample Input 4
+```text
+9
+```
+
+### Sample Output 4
+```text
+Invalid Input
+```
+
+### Python Code
+```python
+ch = input().strip()
+
+if len(ch) == 1 and ch in "AEIOUaeiou":
+    print(f"The Character {ch} is Vowel")
+elif len(ch) == 1 and (('A' <= ch <= 'Z') or ('a' <= ch <= 'z')):
+    print(f"The Character {ch} is Consonant")
+else:
+    print("Invalid Input")
+```
+
+---
+
+## Question 07 – Arithmetic Calculation
+
+### Problem Statement
+Kumar wants to create a calculator program that performs Addition, Subtraction, Multiplication, Division and Modulo based on the given operator.
+
+If the given symbol is not an arithmetic operator, display "Invalid Input".
+
+### Input Format
+1. First input – Integer.
+2. Second input – Integer.
+3. Third input – Arithmetic operator character.
+
+### Sample Input 1
+```text
+3
+4
++
+```
+
+### Sample Output 1
+```text
+Addition of two number is 7.0
+```
+
+### Sample Input 2
+```text
+7
+3
+-
+```
+
+### Sample Output 2
+```text
+Subtraction of two number is 4.0
+```
+
+### Sample Input 3
+```text
+13
+2
+/
+```
+
+### Sample Output 3
+```text
+Division of two number is 6.5
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = input().strip()
+
+if c == "+":
+    print(f"Addition of two number is {float(a+b)}")
+elif c == "-":
+    print(f"Subtraction of two number is {float(a-b)}")
+elif c == "*":
+    print(f"Multiplication of two number is {float(a*b)}")
+elif c == "/":
+    print(f"Division of two number is {float(a/b)}")
+elif c == "%":
+    print(f"Modulo of two number is {float(a%b)}")
+else:
+    print("Invalid Input")
+```
+
+---
+
+## Question 08 – Greatest of Three Numbers
+
+### Problem Statement
+Riya wants to find the greatest of three given integers.
+
+Write a Python program to compare the three numbers and display the maximum value.
+
+### Input Format
+- Three integer values.
+
+### Sample Input 1
+```text
+10
+20
+30
+```
+
+### Sample Output 1
+```text
+Number3 is maximum with value of 30.0
+```
+
+### Sample Input 2
+```text
+5
+6
+6
+```
+
+### Sample Output 2
+```text
+Number2 is maximum with value of 6.0
+```
+
+### Sample Input 3
+```text
+7
+8
+5
+```
+
+### Sample Output 3
+```text
+Number2 is maximum with value of 8.0
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = int(input())
+
+if a >= b and a >= c:
+    print(f"Number1 is maximum with value of {float(a)}")
+elif b >= a and b >= c:
+    print(f"Number2 is maximum with value of {float(b)}")
+else:
+    print(f"Number3 is maximum with value of {float(c)}")
+```
+
+---
+
+## Question 09 – Converting Number to String
+
+### Problem Statement
+Maya wants to convert a number into its corresponding English word.
+
+The input should be between 0 and 9. Otherwise, display "Invalid Input".
+
+### Input Format
+- One integer.
+
+### Sample Input 1
+```text
+0
+```
+
+### Sample Output 1
+```text
+Integer is 0 and String is Zero
+```
+
+### Sample Input 2
+```text
+2
+```
+
+### Sample Output 2
+```text
+Integer is 2 and String is Two
+```
+
+### Sample Input 3
+```text
+10
+```
+
+### Sample Output 3
+```text
+Invalid Input
+```
+
+### Python Code
+```python
+a = int(input())
+
+words = {
+    0: "Zero",
+    1: "One",
+    2: "Two",
+    3: "Three",
+    4: "Four",
+    5: "Five",
+    6: "Six",
+    7: "Seven",
+    8: "Eight",
+    9: "Nine"
+}
+
+if 0 <= a <= 9:
+    print(f"Integer is {a} and String is {words[a]}")
+else:
+    print("Invalid Input")
+```
+
+---
+
+## Question 10 – Eligible for Placement
+
+### Problem Statement
+College management wants to identify eligible students for placement.
+
+Eligibility conditions:
+- If a student has 1 arrear and CGPA is above 70, they are eligible.
+- If a student has 1 or 2 arrears and CGPA is above 75, they are eligible.
+- Remaining students are not eligible.
+
+### Input Format
+1. Student name.
+2. Number of arrears.
+3. CGPA.
+
+### Sample Input 1
+```text
+John
+1
+76
+```
+
+### Sample Output 1
+```text
+Name of the Student:John
+John is Eligible for Placement
+```
+
+### Sample Input 2
+```text
+John
+2
+70
+```
+
+### Sample Output 2
+```text
+Name of the Student:John
+John is Not Eligible for Placement
+```
+
+### Python Code
+```python
+a = input().strip()
+b = int(input())
+c = int(input())
+
+print(f"Name of the Student:{a}")
+
+if b == 1 and c > 70:
+    print(f"{a} is Eligible for Placement")
+elif (b == 1 or b == 2) and c > 75:
+    print(f"{a} is Eligible for Placement")
+else:
+    print(f"{a} is Not Eligible for Placement")
+```
+
+---
+
+## Question 11 – Odd or Even Number
+
+### Problem Statement
+Seela wants to find whether the given number is Even or Odd within the range of 1 to 100.
+
+If the given number is outside the range, display "Invalid Input".
+
+### Input Format
+- One integer.
+
+### Constraints
+- Number must be between 1 and 100.
+
+### Sample Input 1
+```text
+18
+```
+
+### Sample Output 1
+```text
+The Given Number 018 is Even.
+```
+
+### Sample Input 2
+```text
+7
+```
+
+### Sample Output 2
+```text
+The Given Number 007 is Odd.
+```
+
+### Sample Input 3
+```text
+200
+```
+
+### Sample Output 3
+```text
+Invalid Input
+```
+
+### Python Code
+```python
+N = int(input())
+
+if 1 <= N <= 100:
+    if N % 2 == 0:
+        print(f"The Given Number {N:03d} is Even.")
+    else:
+        print(f"The Given Number {N:03d} is Odd.")
+else:
+    print("Invalid Input")
+```
+
+---
+
+## Question 12 – Discount and Revenue
+
+### Problem Statement
+Revenue is calculated using:
+
+Revenue = Selling Price × Quantity
+
+If the revenue is more than Rs.5000, a 10% discount is offered.
+
+Calculate and display the discount and net revenue.
+
+### Input Format
+1. Product price.
+2. Quantity.
+
+### Sample Input 1
+```text
+2000
+45
+```
+
+### Sample Output 1
+```text
+The discount is Rs.9000.00
+The net revenue is Rs.81000.00
+```
+
+### Sample Input 2
+```text
+3000
+2
+```
+
+### Sample Output 2
+```text
+The discount is Rs.600.00
+The net revenue is Rs.5400.00
+```
+
+### Sample Input 3
+```text
+1500
+2
+```
+
+### Sample Output 3
+```text
+The discount is Rs.0
+The net revenue is Rs.3000.00
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+
+rev = a*b
+
+if rev > 5000:
+    dis = rev*0.10
+    print(f"The discount is Rs.{dis:.2f}")
+    print(f"The net revenue is Rs.{rev-dis:.2f}")
+else:
+    print("The discount is Rs.0")
+    print(f"The net revenue is Rs.{rev:.2f}")
+```
+
+---
+
+## Question 13 – Theater Discount
+
+### Problem Statement
+Calculate theater ticket pricing based on:
+- Ticket count: Minimum 5 and maximum 40.
+- Class K: Rs.75 per ticket.
+- Class Q: Rs.150 per ticket.
+- Refreshments: Rs.50 per ticket when selected.
+- Bulk discount: 10% when ticket count is greater than 20.
+- Coupon discount: 2% when coupon is selected.
+
+### Input Format
+1. Ticket count.
+2. Refreshment choice (y/n).
+3. Coupon choice (y/n).
+4. Ticket class (k/q).
+
+### Sample Input 1
+```text
+15
+y
+y
+k
+```
+
+### Sample Output 1
+```text
+Ticket cost:1852.50
+```
+
+### Sample Input 2
+```text
+45
+y
+y
+k
+```
+
+### Sample Output 2
+```text
+Minimum of 5 and Maximum of 40 tickets
+```
+
+### Sample Input 3
+```text
+12
+y
+y
+b
+```
+
+### Sample Output 3
+```text
+Invalid Input
+```
+
+### Python Code
+```python
+tickets = int(input().strip())
+refreshment = input().strip().lower()
+coupon = input().strip().lower()
+seat_type = input().strip().lower()
+
+if tickets < 5 or tickets > 40:
+    print("Minimum of 5 and Maximum of 40 tickets")
+elif seat_type not in ("k", "q"):
+    print("Invalid Input")
+else:
+    rate = 75 if seat_type == "k" else 150
+    ticket_total = tickets*rate
+
+    if tickets > 20:
+        ticket_total = ticket_total-(ticket_total*0.10)
+
+    if coupon == "y":
+        ticket_total = ticket_total-(ticket_total*0.02)
+
+    refreshment_total = tickets*50 if refreshment == "y" else 0
+    final_cost = ticket_total+refreshment_total
+
+    print(f"Ticket cost:{final_cost:.2f}")
+```
+
+---
+
+## Question 14 – Valid Triangle
+
+### Problem Statement
+A triangle is valid if the sum of all three angles is equal to 180 degrees.
+
+Write a Python program to check whether the given three angles form a valid triangle.
+
+### Input Format
+1. First angle.
+2. Second angle.
+3. Third angle.
+
+### Sample Input 1
+```text
+67
+45
+44
+```
+
+### Sample Output 1
+```text
+Triangle is not valid
+```
+
+### Sample Input 2
+```text
+49
+50
+81
+```
+
+### Sample Output 2
+```text
+Triangle is valid
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = int(input())
+
+d = a+b+c
+
+if a > 0 and b > 0 and c > 0 and d == 180:
+    print("Triangle is valid")
+else:
+    print("Triangle is not valid")
+```
+
+---
+
+## Question 15 – Fuel Consumption
+
+### Problem Statement
+Write a program to calculate the fuel consumption of a truck.
+
+Calculate:
+1. Fuel consumption in Liters per 100 kilometers.
+2. Fuel consumption in Miles per gallon.
+
+Conversions:
+- 1 kilometer = 0.6214 miles.
+- 1 liter = 0.2642 gallons.
+
+If the quantity or distance is zero or negative, display "Invalid Input".
+
+### Input Format
+1. Quantity of diesel in liters.
+2. Distance covered in kilometers.
+
+### Sample Input 1
+```text
+23
+12
+```
+
+### Sample Output 1
+```text
+Liters/100KM 191.67
+Miles/gallons 1.23
+```
+
+### Sample Input 2
+```text
+23
+-2
+```
+
+### Sample Output 2
+```text
+Invalid Input
+```
+
+### Sample Input 3
+```text
+-21
+13
+```
+
+### Sample Output 3
+```text
+Invalid Input
+```
+
+### Python Code
+```python
+liters = float(input().strip())
+km = float(input().strip())
+
+if liters <= 0 or km <= 0:
+    print("Invalid Input")
+else:
+    liters_per_100km = (liters/km)*100
+
+    miles = km*0.6214
+    gallons = liters*0.2642
+
+    mpg = miles/gallons
+
+    print(f"Liters/100KM {liters_per_100km:.2f}")
+    print(f"Miles/gallons {mpg:.2f}")
+```
+
+---
+
+## Question 16 – Time 23
+
+### Problem Statement
+Sita gives Radha three input values representing hours, minutes and seconds.
+
+Normalize the time by:
+- Converting overflowed seconds into minutes.
+- Converting overflowed minutes into hours.
+
+Display the total number of hours, minutes and seconds.
+
+### Input Format
+1. Hours.
+2. Minutes.
+3. Seconds.
+
+### Sample Input 1
+```text
+1
+15
+10
+```
+
+### Sample Output 1
+```text
+Total Number of hours is 1
+Total Number of minutes is 15
+Total Number of seconds is 10
+```
+
+### Sample Input 2
+```text
+1
+50
+120
+```
+
+### Sample Output 2
+```text
+Total Number of hours is 1
+Total Number of minutes is 52
+Total Number of seconds is 0
+```
+
+### Python Code
+```python
+nh = int(input())
+nm = int(input())
+ns = int(input())
+
+nm = nm+ns//60
+ns = ns%60
+
+nh = nh+nm//60
+nm = nm%60
+
+print(f"Total Number of hours is {nh}")
+print(f"Total Number of minutes is {nm}")
+print(f"Total Number of seconds is {ns}")
+```
+
+---
+
+## Question 17 – FOE College
+
+### Problem Statement
+FOE College wants to identify the department that has achieved the maximum number of placements.
+
+Participating departments:
+- CSE
+- ECE
+- MECH
+
+Conditions:
+- If any input is negative, display "Input is Invalid".
+- If all departments have equal placements, display "None of the department has got the highest placement".
+- If multiple departments share the highest placement, display all of them.
+
+### Input Format
+Three integers:
+1. CSE placements.
+2. ECE placements.
+3. MECH placements.
+
+### Sample Input 1
+```text
+102
+90
+77
+```
+
+### Sample Output 1
+```text
+Highest Placement: CSE
+```
+
+### Sample Input 2
+```text
+0
+0
+0
+```
+
+### Sample Output 2
+```text
+None of the department has got the highest placement
+```
+
+### Sample Input 3
+```text
+65
+56
+65
+```
+
+### Sample Output 3
+```text
+Highest Placement: CSE MECH
+```
+
+### Sample Input 4
+```text
+45
+-23
+-12
+```
+
+### Sample Output 4
+```text
+Input is Invalid
+```
+
+### Python Code
+```python
+cse = int(input().strip())
+ece = int(input().strip())
+mech = int(input().strip())
+
+if cse < 0 or ece < 0 or mech < 0:
+    print("Input is Invalid")
+elif cse == ece and ece == mech:
+    print("None of the department has got the highest placement")
+else:
+    highest = max(cse, ece, mech)
+
+    winners = []
+
+    if cse == highest:
+        winners.append("CSE")
+
+    if ece == highest:
+        winners.append("ECE")
+
+    if mech == highest:
+        winners.append("MECH")
+
+    print(f"Highest Placement: {' '.join(winners)}")
+```
+
+---
+
+## Concepts Learned
+
+By solving these 17 programs, the following Python concepts are covered.
+
+### 1. Conditional Statements
+- `if`
+- `if-else`
+- `if-elif-else`
+- Nested if
+- Multiple conditions
+
+### 2. Comparison Operators
+- Greater than (`>`)
+- Less than (`<`)
+- Greater than or equal to (`>=`)
+- Less than or equal to (`<=`)
+- Equal to (`==`)
+- Not equal to (`!=`)
+
+### 3. Logical Operators
+- AND (`and`)
+- OR (`or`)
+- NOT (`not`)
+
+### 4. Arithmetic Operators
+- Addition (`+`)
+- Subtraction (`-`)
+- Multiplication (`*`)
+- Division (`/`)
+- Floor Division (`//`)
+- Modulo (`%`)
+
+### 5. Python Functions and Methods
+- `int()`
+- `float()`
+- `input()`
+- `strip()`
+- `lower()`
+- `max()`
+- `abs()`
+- `len()`
+- `append()`
+- `join()`
+
+### 6. Other Important Concepts
+- Character comparison
+- String formatting
+- Dictionary
+- List
+- Decimal formatting
+- Percentage calculation
+- Input validation
+- Problem solving
+
+---
+
+## Notes
+
+1. All programs are written using Python 3.
+2. Problem statements and sample formatting are organized for readability.
+3. The solutions preserve the supplied sample-output formats.
+4. Question 02 uses the specified grading thresholds.
+5. Question 13 applies the bulk discount before the coupon discount and adds refreshments afterward, as in the supplied solution.
+6. The uploaded material contains 17 identifiable questions.
+7. HackerRank hidden test cases have not been verified.
+
+---
+
+## Repository Information
+
+**Day 03 – Conditional Statements and Decision Making**
+
+- Training: SMVEC Placement Training
+- Language: Python 3
+- Platform: HackerRank
+- Total Programs: 17
