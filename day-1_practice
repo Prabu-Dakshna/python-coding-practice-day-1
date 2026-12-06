@@ -1,0 +1,321 @@
+# Python Programming – Basic Input, Output & Data Type Operations
+
+This repository contains 8 basic Python programming problems covering input/output operations, data type conversion, ASCII conversion, decimal formatting, mathematical functions, string formatting, and square root calculations.
+
+## 📚 Questions List
+
+| No. | Problem Name | Concepts Covered |
+|---|---|---|
+| 01 | Execute the Statement | Input and Output |
+| 02 | Statement Execution | Data Types and Formatted Output |
+| 03 | ASCII Conversion | Type Conversion (`chr()`) |
+| 04 | Decimal Formatting – 01 | Decimal Precision |
+| 05 | Decimal Formatting – 02 | Decimal Truncation and Rounding |
+| 06 | Math Functions | Floor, Ceil, Round, Square Root, Power |
+| 07 | Student Profile Formatter | Input Handling and String Formatting |
+| 08 | Square Root of Two Data | Math Module and Float Formatting |
+
+---
+
+## Question 1: Execute the Statement
+
+### Problem Statement
+Write a Python program to read a string from the user and display the same string as output.
+
+### Input Format
+- Input consists of a string.
+
+### Sample Input
+```text
+welcome to c programming language
+```
+
+### Sample Output
+```text
+welcome to c programming language
+```
+
+### Python Code
+```python
+a = input()
+print(a)
+```
+
+---
+
+## Question 2: Statement Execution
+
+### Problem Statement
+Write a Python program to read five inputs of different data types and display them using formatted statements.
+
+### Input Format
+1. First input – Integer
+2. Second input – Float
+3. Third input – Character
+4. Fourth input – String
+5. Fifth input – String
+
+### Sample Input
+```text
+23
+45.56
+A
+hello
+hello world
+```
+
+### Sample Output
+```text
+Integer is 23
+Float is 45.56
+Character is A
+Strings are hello and hello world
+```
+
+### Python Code
+```python
+a = int(input())
+b = float(input())
+c = input()
+d = input()
+e = input()
+
+print(f"Integer is {a}")
+print(f"Float is {b}")
+print(f"Character is {c}")
+print(f"Strings are {d} and {e}")
+```
+
+---
+
+## Question 3: ASCII Conversion
+
+### Problem Statement
+Write a Python program to convert an integer into its corresponding ASCII character.
+
+### Input Format
+- Input consists of an integer.
+
+### Sample Input 1
+```text
+68
+```
+
+### Sample Output 1
+```text
+D
+```
+
+### Sample Input 2
+```text
+111
+```
+
+### Sample Output 2
+```text
+o
+```
+
+### Python Code
+```python
+a = int(input())
+print(chr(a))
+```
+
+---
+
+## Question 4: Decimal Formatting – 01
+
+### Problem Statement
+Write a Python program to display a given floating-point number in different decimal precision formats.
+
+### Input Format
+- Input consists of a float value.
+
+### Sample Input 1
+```text
+34.12345
+```
+
+### Sample Output 1
+```text
+34.12345 34.1235 34.123 34.12 34.1 34
+```
+
+### Sample Input 2
+```text
+56.67897
+```
+
+### Sample Output 2
+```text
+56.67897 56.6790 56.679 56.68 56.7 56
+```
+
+### Python Code
+```python
+a = float(input())
+
+print(f"{a:.5f} {a:.4f} {a:.3f} {a:.2f} {a:.1f} {int(a)}")
+```
+
+---
+
+## Question 5: Decimal Formatting – 02
+
+### Problem Statement
+Diya wants to understand decimal formatting. Write a Python program to display a floating-point number using truncation and rounding to two decimal places.
+
+### Input Format
+- Input consists of a float value.
+
+### Sample Input
+```text
+45.3456
+```
+
+### Sample Output
+```text
+45.34 45.35
+```
+
+### Python Code
+```python
+a = float(input())
+
+print(f"{int(a * 100) / 100:.2f} {a:.2f}")
+```
+
+---
+
+## Question 6: Math Functions
+
+### Problem Statement
+Kumar wants to understand how mathematical functions work in Python. Write a program to perform floor, ceiling, rounding, square root, and power operations.
+
+### Input Format
+1. First input – Float value (for floor, ceil, and round).
+2. Second input – Integer (for square root).
+3. Third input – Integer (for base value).
+4. Fourth input – Integer (for power value).
+
+### Sample Input
+```text
+67.6734
+16
+5
+2
+```
+
+### Sample Output
+```text
+67
+68
+68
+4
+25
+```
+
+### Python Code
+```python
+import math
+
+a = float(input())
+b = int(input())
+c = int(input())
+d = int(input())
+
+print(math.floor(a))
+print(math.ceil(a))
+print(round(a))
+print(int(math.sqrt(b)))
+print(int(math.pow(c, d)))
+```
+
+---
+
+## Question 7: Student Profile Formatter
+
+### Problem Statement
+Write a Python program to read five attributes: an integer ID, a floating-point value, a character, a single-word string, and a description. Display them in the specified formatted tag.
+
+### Input Format
+Five inputs in order:
+1. Integer
+2. Float
+3. Character
+4. Single-word string
+5. Description string
+
+### Sample Input
+```text
+101 29.99 A Logitech WirelessOpticalMouse
+```
+
+### Sample Output
+```text
+[TAG-101-A] Logitech: WirelessOpticalMouse ($29.9)
+```
+
+### Python Code
+```python
+a, b, c, d, e = input().split()
+
+a = int(a)
+b = float(b)
+
+print(f"[TAG-{a}-{c}] {d}: {e} (${int(b * 10) / 10})")
+```
+
+---
+
+## Question 8: Square Root of Two Data
+
+### Problem Statement
+Write a Python program to find the square root of two integer values and display the results in float format with two decimal places.
+
+### Input Format
+- Two integer values.
+
+### Sample Input
+```text
+3 4
+```
+
+### Sample Output
+```text
+1.73 2.00
+```
+
+### Python Code
+```python
+import math
+
+a, b = map(int, input().split())
+
+print(f"{math.sqrt(a):.2f} {math.sqrt(b):.2f}")
+```
+
+---
+
+## Concepts Learned
+
+By solving these 8 problems, the following Python concepts are covered:
+
+- Reading input using `input()`.
+- Displaying output using `print()`.
+- Integer and float type conversion.
+- Character conversion using `chr()`.
+- Formatted strings using f-strings.
+- Decimal precision using format specifiers.
+- Truncation and rounding.
+- Mathematical functions using the `math` module.
+- Multiple input handling using `split()` and `map()`.
+- Square root and power calculations.
+
+## Language Used
+**Python 3**
+
+## Platform
+**HackerRank**
+
