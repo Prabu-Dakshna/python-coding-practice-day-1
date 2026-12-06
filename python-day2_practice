@@ -1,0 +1,1172 @@
+# Day 02 – Arithmetic Operators and Basic Calculations
+
+**SMVEC Placement Training**
+
+- **Language:** Python 3
+- **Platform:** HackerRank
+- **Total Programs:** 20
+
+---
+
+## Question 01 – Arithmetic Calculation
+
+### Problem Statement
+Sila wants to know how arithmetic operators work in programming. Write a Python program to perform basic arithmetic calculations.
+
+### Input Format
+- First input – Integer.
+- Second input – Integer.
+
+### Sample Input
+```text
+45
+7
+```
+
+### Sample Output
+```text
+Addition=52
+Subtraction=38
+Multiplication=315
+Division=6
+Modulo=3
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+
+print(f"Addition={a+b}")
+print(f"Subtraction={a-b}")
+print(f"Multiplication={a*b}")
+print(f"Division={a//b}")
+print(f"Modulo={a%b}")
+```
+
+---
+
+## Question 02 – Mark Calculation
+
+### Problem Statement
+John wants to calculate the subject marks. Write a Python program to calculate the total and average marks of a student.
+
+### Input Format
+1. First input – Student name.
+2. Next five inputs – Integer marks.
+
+### Sample Input
+```text
+John
+100
+99
+100
+100
+99
+```
+
+### Sample Output
+```text
+Name of the Student:John
+Total marks:498
+Average marks:99.6
+```
+
+### Python Code
+```python
+name = input()
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+e = int(input())
+
+total = a+b+c+d+e
+avg = total/5
+
+print(f"Name of the Student:{name}")
+print(f"Total marks:{total}")
+print(f"Average marks:{avg}")
+```
+
+---
+
+## Question 03 – Shape Calculation (Area)
+
+### Problem Statement
+Veena wants to calculate the area of Square, Rectangle, Circle and Triangle.
+
+### Formulas
+- Square = a × a
+- Rectangle = length × breadth
+- Circle = π × r × r
+- Triangle = (base × height) / 2
+
+### Input Format
+1. First input – Side of square.
+2. Second and third inputs – Length and breadth.
+3. Fourth input – Radius.
+4. Fifth and sixth inputs – Base and height.
+
+### Sample Input 1
+```text
+2
+3
+2
+3
+6
+5
+```
+
+### Sample Output 1
+```text
+Area of Square=4
+Area of Rectangle=6
+Area of Circle=28.27
+Area of Triangle=15
+```
+
+### Sample Input 2
+```text
+2
+3
+4
+5
+6
+7
+```
+
+### Sample Output 2
+```text
+Area of Square=4
+Area of Rectangle=12
+Area of Circle=78.53
+Area of Triangle=21
+```
+
+### Python Code
+```python
+a = int(input())
+l = int(input())
+b = int(input())
+r = int(input())
+base = int(input())
+h = int(input())
+
+square = a*a
+rectangle = l*b
+circle = 3.14159*r*r
+triangle = (base*h)//2
+
+circle = int(circle*100)/100
+
+print(f"Area of Square={square}")
+print(f"Area of Rectangle={rectangle}")
+print(f"Area of Circle={circle:.2f}")
+print(f"Area of Triangle={triangle}")
+```
+
+---
+
+## Question 04 – Shape Calculation (Perimeter)
+
+### Problem Statement
+Veena wants to calculate the perimeter of Square, Rectangle, Circle and Triangle.
+
+### Formulas
+- Square = 4 × a
+- Rectangle = 2 × (length + width)
+- Circle = 2 × π × r
+- Triangle = Sum of three sides.
+
+### Input Format
+1. First input – Side of square.
+2. Second and third inputs – Length and width.
+3. Fourth input – Radius.
+4. Fifth, sixth and seventh inputs – Three sides of triangle.
+
+### Sample Input
+```text
+9
+8
+7
+6
+5
+4
+3
+```
+
+### Sample Output
+```text
+Perimeter of Square:36
+Perimeter of Rectangle:30
+Perimeter of Circle:37.69
+Perimeter of Triangle:12
+```
+
+### Python Code
+```python
+a = int(input())
+l = int(input())
+w = int(input())
+r = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+
+square = 4*a
+rectangle = 2*(l+w)
+circle = 2*3.14159*r
+triangle = b+c+d
+
+circle = int(circle*100)/100
+
+print(f"Perimeter of Square:{square}")
+print(f"Perimeter of Rectangle:{rectangle}")
+print(f"Perimeter of Circle:{circle:.2f}")
+print(f"Perimeter of Triangle:{triangle}")
+```
+
+---
+
+## Question 05 – Bill Generator 2
+
+### Problem Statement
+Vohra went to a movie with his friends in a Wave theatre. During the break, he bought pizzas, puffs and cool drinks.
+
+Prices:
+- Pizza = Rs.100
+- Puffs = Rs.20
+- Cool drink = Rs.10
+
+Generate the bill for the purchased items.
+
+### Input Format
+1. Number of pizzas.
+2. Number of puffs.
+3. Number of cool drinks.
+
+### Sample Input 1
+```text
+12
+7
+3
+```
+
+### Sample Output 1
+```text
+Bill Details
+No of pizzas:12
+No of puffs:7
+No of cooldrinks:3
+Total price=1370
+ENJOY THE SHOW!!!
+```
+
+### Sample Input 2
+```text
+11
+12
+19
+```
+
+### Sample Output 2
+```text
+Bill Details
+No of pizzas:11
+No of puffs:12
+No of cooldrinks:19
+Total price=1530
+ENJOY THE SHOW!!!
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = int(input())
+
+total = (a*100)+(b*20)+(c*10)
+
+print("Bill Details")
+print(f"No of pizzas:{a}")
+print(f"No of puffs:{b}")
+print(f"No of cooldrinks:{c}")
+print(f"Total price={total}")
+print("ENJOY THE SHOW!!!")
+```
+
+---
+
+## Question 06 – Dept Repay
+
+### Problem Statement
+Alice borrowed Rs. X for Y years from a construction company owner at R% interest per annum.
+
+Calculate:
+1. Interest.
+2. Total amount.
+3. Discount (2% of interest).
+4. Final settlement amount.
+
+All rupee values should be displayed with two decimal places.
+
+### Input Format
+1. Principal amount.
+2. Rate of interest.
+3. Number of years.
+
+### Sample Input 1
+```text
+100
+1
+10
+```
+
+### Sample Output 1
+```text
+10.00
+110.00
+0.20
+109.80
+```
+
+### Sample Input 2
+```text
+7000
+3
+5
+```
+
+### Sample Output 2
+```text
+1050.00
+8050.00
+21.00
+8029.00
+```
+
+### Python Code
+```python
+p = int(input())
+r = int(input())
+t = int(input())
+
+interest = (p*r*t)/100
+amount = p+interest
+discount = interest*2/100
+settlement = amount-discount
+
+print(f"{interest:.2f}")
+print(f"{amount:.2f}")
+print(f"{discount:.2f}")
+print(f"{settlement:.2f}")
+```
+
+---
+
+## Question 07 – The Newspaper Agency
+
+### Problem Statement
+A newspaper agency sells `w` copies of a special edition newspaper for Rs. `x` per copy. The cost to the agency for each newspaper is Rs. `y`.
+
+The agency also pays a fixed cost of Rs.100 per Sunday.
+
+Calculate the profit obtained by the newspaper agency.
+
+### Input Format
+Three integers:
+1. Number of copies sold (w).
+2. Selling price per copy (x).
+3. Cost per copy (y).
+
+### Sample Input 1
+```text
+1000
+2
+1
+```
+
+### Sample Output 1
+```text
+900
+```
+
+### Sample Input 2
+```text
+200
+4
+2
+```
+
+### Sample Output 2
+```text
+300
+```
+
+### Python Code
+```python
+w = int(input())
+x = int(input())
+y = int(input())
+
+profit = (w*x)-(w*y)-100
+
+print(profit)
+```
+
+---
+
+## Question 08 – Harry Potter and the Sorcerer's Stone
+
+### Problem Statement
+A four-digit number is printed on a door. The door opens when the first and last digits of the number are added.
+
+Ignore any sign in front of the number.
+
+Write a program to calculate the sum of the first and last digits.
+
+### Input Format
+- A single integer.
+
+### Sample Input 1
+```text
+1001
+```
+
+### Sample Output 1
+```text
+2
+```
+
+### Sample Input 2
+```text
+1543
+```
+
+### Sample Output 2
+```text
+4
+```
+
+### Python Code
+```python
+n = int(input())
+n = abs(n)
+
+a = n//1000
+b = n%10
+
+print(a+b)
+```
+
+---
+
+## Question 09 – Bookshop Bill Calculator
+
+### Problem Statement
+A bookshop sells each book for $10.
+
+Write a Python program to calculate the total cost based on the number of books purchased.
+
+### Input Format
+- One integer representing the number of books.
+
+### Sample Input 1
+```text
+25
+```
+
+### Sample Output 1
+```text
+The total cost is: $250
+```
+
+### Sample Input 2
+```text
+100
+```
+
+### Sample Output 2
+```text
+The total cost is: $1000
+```
+
+### Python Code
+```python
+a = int(input())
+
+total = a*10
+
+print(f"The total cost is: ${total}")
+```
+
+---
+
+## Question 10 – Eid Festival Gift Planner
+
+### Problem Statement
+During Eid, a family prepares gift boxes for their relatives and also prepares some extra gift boxes.
+
+Calculate the total number of gifts and the overall cost based on the price of each gift.
+
+### Input Format
+1. Number of relatives.
+2. Number of extra gifts.
+3. Price of each gift.
+
+### Sample Input 1
+```text
+8
+4
+12
+```
+
+### Sample Output 1
+```text
+Total gifts: 12
+Total cost: $144
+```
+
+### Sample Input 2
+```text
+1
+1
+100
+```
+
+### Sample Output 2
+```text
+Total gifts: 2
+Total cost: $200
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = int(input())
+
+total = a+b
+cost = total*c
+
+print(f"Total gifts: {total}")
+print(f"Total cost: ${cost}")
+```
+
+---
+
+## Question 11 – School Bus Seat Planner
+
+### Problem Statement
+A school organizes an educational trip for students.
+
+Each bus has a fixed seating capacity.
+
+Calculate:
+1. Total buses required.
+2. Number of empty seats in the last bus.
+
+### Input Format
+1. Total number of students.
+2. Bus seating capacity.
+
+### Sample Input 1
+```text
+120
+50
+```
+
+### Sample Output 1
+```text
+Total buses needed: 3
+Seats left in last bus: 30
+```
+
+### Sample Input 2
+```text
+200
+60
+```
+
+### Sample Output 2
+```text
+Total buses needed: 4
+Seats left in last bus: 40
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+
+bus = (a+b-1)//b
+seats = (bus*b)-a
+
+print(f"Total buses needed: {bus}")
+print(f"Seats left in last bus: {seats}")
+```
+
+---
+
+## Question 12 – Road Trip Distance Calculator
+
+### Problem Statement
+A car travels at a constant speed of 60 kilometres per hour.
+
+Calculate the total distance travelled after subtracting the time spent on stops.
+
+### Input Format
+1. Total time in hours.
+2. Total stop time in hours.
+
+### Sample Input 1
+```text
+3
+0.5
+```
+
+### Sample Output 1
+```text
+The total distance traveled is: 150.00 km
+```
+
+### Sample Input 2
+```text
+7.5
+2.5
+```
+
+### Sample Output 2
+```text
+The total distance traveled is: 300.00 km
+```
+
+### Python Code
+```python
+a = float(input())
+b = float(input())
+
+distance = (a-b)*60
+
+print(f"The total distance traveled is: {distance:.2f} km")
+```
+
+---
+
+## Question 13 – Bank Balance Calculation
+
+### Problem Statement
+A bank account has an initial balance. The customer deposits some money and withdraws some money.
+
+Calculate and display the final bank balance.
+
+### Input Format
+1. Initial balance.
+2. Deposit amount.
+3. Withdrawal amount.
+
+### Sample Input 1
+```text
+750
+0
+250
+```
+
+### Sample Output 1
+```text
+Your final balance is: $500
+```
+
+### Sample Input 2
+```text
+0
+500
+200
+```
+
+### Sample Output 2
+```text
+Your final balance is: $300
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = int(input())
+
+balance = a+b-c
+
+print(f"Your final balance is: ${balance}")
+```
+
+---
+
+## Question 14 – Employee Salary Calculation 5
+
+### Problem Statement
+An organization calculates employee salary based on:
+- Basic salary.
+- House Rent Allowance (HRA).
+- Dearness Allowance (DA).
+- Tax deduction.
+
+Calculate the gross salary and net salary.
+
+### Input Format
+1. Basic salary.
+2. HRA amount.
+3. DA amount.
+4. Tax deduction.
+
+### Sample Input 1
+```text
+25000
+5000
+3000
+2000
+```
+
+### Sample Output 1
+```text
+Gross Salary: 33000
+Net Salary: 31000
+```
+
+### Sample Input 2
+```text
+18000
+3000
+2000
+1500
+```
+
+### Sample Output 2
+```text
+Gross Salary: 23000
+Net Salary: 21500
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+
+gross = a+b+c
+net = gross-d
+
+print(f"Gross Salary: {gross}")
+print(f"Net Salary: {net}")
+```
+
+---
+
+## Question 15 – Age Calculation 2
+
+### Problem Statement
+A software application receives a person's age in years.
+
+Convert the given age into:
+- Months (1 year = 12 months).
+- Weeks (1 year = 52 weeks).
+- Days (1 year = 365 days).
+
+### Input Format
+- A single integer representing age in years.
+
+### Sample Input 1
+```text
+25
+```
+
+### Sample Output 1
+```text
+Age in Months: 300
+Age in Weeks: 1300
+Age in Days: 9125
+```
+
+### Sample Input 2
+```text
+18
+```
+
+### Sample Output 2
+```text
+Age in Months: 216
+Age in Weeks: 936
+Age in Days: 6570
+```
+
+### Python Code
+```python
+a = int(input())
+
+months = a*12
+weeks = a*52
+days = a*365
+
+print(f"Age in Months: {months}")
+print(f"Age in Weeks: {weeks}")
+print(f"Age in Days: {days}")
+```
+
+---
+
+## Question 16 – Monthly Savings Calculation
+
+### Problem Statement
+An employee receives a fixed monthly salary and spends money on rent, food and transportation.
+
+Calculate:
+1. Total monthly expenses.
+2. Monthly savings.
+3. Annual savings.
+
+### Input Format
+1. Monthly salary.
+2. Monthly rent.
+3. Food expense.
+4. Transportation expense.
+
+### Sample Input
+```text
+35000
+12500
+6500
+4000
+```
+
+### Sample Output
+```text
+Total Expenses: 23000
+Monthly Savings: 12000
+Annual Savings: 144000
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+
+expenses = b+c+d
+monthly = a-expenses
+annual = monthly*12
+
+print(f"Total Expenses: {expenses}")
+print(f"Monthly Savings: {monthly}")
+print(f"Annual Savings: {annual}")
+```
+
+---
+
+## Question 17 – Digital Wallet Balance 1
+
+### Problem Statement
+A digital wallet contains an initial balance. The customer performs three transactions.
+
+Calculate:
+1. Total transaction amount.
+2. Remaining wallet balance.
+
+### Input Format
+1. Initial wallet balance.
+2. First transaction amount.
+3. Second transaction amount.
+4. Third transaction amount.
+
+### Sample Input 1
+```text
+10000
+1250
+2300
+750
+```
+
+### Sample Output 1
+```text
+Total Transactions: 4300
+Remaining Balance: 5700
+```
+
+### Sample Input 2
+```text
+20000
+4500
+2500
+1500
+```
+
+### Sample Output 2
+```text
+Total Transactions: 8500
+Remaining Balance: 11500
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+
+total = b+c+d
+balance = a-total
+
+print(f"Total Transactions: {total}")
+print(f"Remaining Balance: {balance}")
+```
+
+---
+
+## Question 18 – ATM Cash Distribution
+
+### Problem Statement
+An ATM distributes money using ₹500, ₹200 and ₹50 currency notes.
+
+Always use the largest available denomination first to minimize the number of notes.
+
+Calculate the number of notes required for each denomination.
+
+### Input Format
+- A single integer representing the withdrawal amount.
+- The amount will be a multiple of ₹50.
+
+### Sample Input 1
+```text
+18750
+```
+
+### Sample Output 1
+```text
+500 Notes: 37
+200 Notes: 1
+50 Notes: 1
+```
+
+### Sample Input 2
+```text
+2500
+```
+
+### Sample Output 2
+```text
+500 Notes: 5
+200 Notes: 0
+50 Notes: 0
+```
+
+### Python Code
+```python
+a = int(input())
+
+b = a//500
+a = a%500
+
+c = a//200
+a = a%200
+
+d = a//50
+
+print(f"500 Notes: {b}")
+print(f"200 Notes: {c}")
+print(f"50 Notes: {d}")
+```
+
+---
+
+## Question 19 – Manufacturing Cost Calculation
+
+### Problem Statement
+A manufacturing company produces a specific quantity of products.
+
+Each product requires:
+- Raw materials.
+- Labour.
+- Packaging.
+
+Calculate the cost per product and the total manufacturing cost.
+
+### Input Format
+1. Total number of products.
+2. Raw material cost per product.
+3. Labour cost per product.
+4. Packaging cost per product.
+
+### Sample Input
+```text
+1250
+85
+35
+15
+```
+
+### Sample Output
+```text
+Cost Per Product: 135
+Total Manufacturing Cost: 168750
+```
+
+### Python Code
+```python
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+
+cost = b+c+d
+total = a*cost
+
+print(f"Cost Per Product: {cost}")
+print(f"Total Manufacturing Cost: {total}")
+```
+
+---
+
+## Question 20 – Currency Distribution
+
+### Problem Statement
+A bank distributes money using the following currency denominations:
+
+- ₹2000
+- ₹500
+- ₹200
+- ₹100
+- ₹50
+- ₹10
+
+Always distribute the largest denomination first and calculate the number of notes required.
+
+### Input Format
+- A single integer representing the total amount.
+- The amount will be a multiple of ₹10.
+
+### Sample Input 1
+```text
+187650
+```
+
+### Sample Output 1 (Corrected)
+```text
+2000 Notes: 93
+500 Notes: 3
+200 Notes: 0
+100 Notes: 1
+50 Notes: 1
+10 Notes: 0
+```
+
+**Note:** The original HackerRank sample output contains an error. The 500 notes should be 3, not 1.
+
+### Sample Input 2
+```text
+12360
+```
+
+### Sample Output 2
+```text
+2000 Notes: 6
+500 Notes: 0
+200 Notes: 1
+100 Notes: 1
+50 Notes: 1
+10 Notes: 1
+```
+
+### Python Code
+```python
+a = int(input())
+
+b = a//2000
+a = a%2000
+
+c = a//500
+a = a%500
+
+d = a//200
+a = a%200
+
+e = a//100
+a = a%100
+
+f = a//50
+a = a%50
+
+g = a//10
+
+print(f"2000 Notes: {b}")
+print(f"500 Notes: {c}")
+print(f"200 Notes: {d}")
+print(f"100 Notes: {e}")
+print(f"50 Notes: {f}")
+print(f"10 Notes: {g}")
+```
+
+---
+
+## Concepts Learned
+
+By solving these 20 programs, the following Python concepts are covered:
+
+### 1. Basic Python Concepts
+- Input and Output
+- Variables
+- Integer Data Type
+- Float Data Type
+- String Data Type
+- Type Conversion
+
+### 2. Arithmetic Operators
+- Addition (`+`)
+- Subtraction (`-`)
+- Multiplication (`*`)
+- Division (`/`)
+- Floor Division (`//`)
+- Modulo (`%`)
+
+### 3. Mathematical Calculations
+- Area Calculation
+- Perimeter Calculation
+- Simple Interest
+- Percentage Calculation
+- Profit Calculation
+- Salary Calculation
+- Average Calculation
+
+### 4. Other Important Concepts
+- Variable Reassignment
+- Absolute Value (`abs()`)
+- F-String Formatting
+- Decimal Formatting
+- Currency Distribution
+- Mathematical Expressions
+- Logical Thinking
+- Problem Solving
+
+---
+
+## Important Notes
+
+1. All solutions are written using Python 3.
+2. Problem statements and sample formatting are organized for readability.
+3. Circle calculations use truncation to match the supplied samples.
+4. Triangle area uses integer division as in the supplied solution.
+5. Question 20 includes the corrected first sample output.
+6. The solutions assume valid inputs, including nonzero divisors and positive bus capacity.
+7. HackerRank hidden test cases have not been verified.
+
+---
+
+## Repository Information
+
+**Day 02 – Arithmetic Operators and Basic Calculations**
+
+- Training: SMVEC Placement Training
+- Language: Python 3
+- Platform: HackerRank
+- Total Programs: 20
